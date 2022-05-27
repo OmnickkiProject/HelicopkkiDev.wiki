@@ -1,4 +1,4 @@
-### [실행 환경](https://github.com/OmnickkiProject/HelicopkkiDev/wiki/%EC%8B%A4%ED%96%89-%ED%99%98%EA%B2%BD)
+* [실행 환경](https://github.com/OmnickkiProject/HelicopkkiDev/wiki/%EC%8B%A4%ED%96%89-%ED%99%98%EA%B2%BD)
 * [설치 및 삭제](https://github.com/OmnickkiProject/HelicopkkiDev/wiki/%EC%84%A4%EC%B9%98-%EB%B0%8F-%EC%82%AD%EC%A0%9C)
 * [사용 방법](https://github.com/OmnickkiProject/HelicopkkiDev/wiki/%EC%82%AC%EC%9A%A9-%EB%B0%A9%EB%B2%95)
 * [설정 화면](https://github.com/OmnickkiProject/HelicopkkiDev/wiki/%EC%84%A4%EC%A0%95-%ED%99%94%EB%A9%B4)
